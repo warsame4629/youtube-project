@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>website one</title>
+    <style>
+        body{
+            margin-top: 0px;
+             
+        }
+        .head{
+           display: flex;
+           flex-direction: row;
+           flex: 1;
+            height: 60px;
+            border-width: 1px;
+            border-style: solid;
+            border-color: brown;
+            justify-content: center;
+
+           
+        }
+        .menus{
+           
+            flex: 1;
+            background-color: aqua;
+            display: flex;
+           justify-content: end;
+          
+        }
+        .search{
+            display: flex;
+        flex: 2;
+        }
+        input{
+            display: flex;
+            justify-content: center;
+            height: 40px;
+            flex: 1;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="head">
+        <div class="search">
+            <input type="text" name="search">
+        </div>
+        <div class="menus">
+            <button>Home</button>
+            <button>About</button>
+            <button>Contacts</button>
+        </div>
+    </div>
+    
+</body>
+</html>
